@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ELECTEAM E&C</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>ELECTEAM E&C</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">Qui sommes-nous</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <section class="page-header">
+        <h1>Contactez-nous</h1>
+    </section>
+
+    <section class="container contact-section">
+        <div class="contact-content">
+            <div class="contact-info">
+                <h2>Informations de Contact</h2>
+                <div class="info-item">
+                    <h3>📞 Téléphone</h3>
+                    <p><a href="tel:+213661217749">+213 661 217 749</a></p>
+                </div>
+                <div class="info-item">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:consultations@electeam-ec.com">consultations@electeam-ec.com</a></p>
+                </div>
+                <div class="info-item">
+                    <h3>📍 Adresse</h3>
+                    <p>Ain Soltane, Kouba<br>Alger, Algérie</p>
+                </div>
+                <div class="info-item">
+                    <h3>🔗 Réseaux Sociaux</h3>
+                    <p><a href="https://www.linkedin.com/company/electeam-e-c?originalSubdomain=dz" target="_blank">LinkedIn</a></p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>Formulaire de Contact</h2>
+                <form action="https://formspree.io/f/xyzqwert" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom et Prénom *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Adresse</label>
+                        <input type="text" id="address" name="address">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Sujet *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                </form>
+                <p class="form-note">* Champs obligatoires</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Nous Répondons Rapidement</h2>
+            <p>Notre équipe vous contactera sous 24 heures</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ELECTEAM E&C</h4>
+                    <p>Solutions électriques industrielles de qualité</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +213 661 217 749</p>
+                    <p>📧 consultations@electeam-ec.com</p>
+                    <p>📍 Ain Soltane, Kouba - Alger</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <a href="https://www.linkedin.com/company/electeam-e-c?originalSubdomain=dz" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ELECTEAM E&C. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form handling
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            // Le formulaire sera traité par Formspree
+            console.log('Formulaire en cours d\'envoi...');
+        });
+    </script>
+</body>
+</html>
